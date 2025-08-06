@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Vishnu CR</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Vishnu CR</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact</h1>
+            <p class="page-subtitle">Get in touch and test the contact functionality</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="content-section">
+        <div class="container">
+            <!-- Contact Information -->
+            <div class="content-grid" style="margin-bottom: 4rem;">
+                <div class="content-card">
+                    <h3><i class="fas fa-globe"></i> Domain Status</h3>
+                    <p>Your domain <strong>vishnucr.brave</strong> is now live and fully operational. All pages are working correctly and the site is ready for visitors.</p>
+                </div>
+                <div class="content-card">
+                    <h3><i class="fas fa-envelope"></i> Email Setup</h3>
+                    <p>You can now set up custom email addresses for your domain (e.g., hello@vishnucr.brave, contact@vishnucr.brave) through your hosting provider.</p>
+                </div>
+                <div class="content-card">
+                    <h3><i class="fas fa-chart-line"></i> Analytics Ready</h3>
+                    <p>The website is ready for analytics integration. You can add Google Analytics, Facebook Pixel, or other tracking tools to monitor your site's performance.</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #3b82f6;">
+                    <i class="fas fa-paper-plane"></i> Test Contact Form
+                </h2>
+                <p style="text-align: center; color: #6b7280; margin-bottom: 2rem;">
+                    This is a sample contact form to test the functionality. In a real application, this would send emails to your domain.
+                </p>
+                
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-comment"></i> Message</label>
+                        <textarea id="message" name="message" placeholder="Enter your message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Additional Information -->
+            <div class="content-grid" style="margin-top: 4rem;">
+                <div class="content-card">
+                    <h3><i class="fas fa-info-circle"></i> Domain Information</h3>
+                    <p><strong>Domain:</strong> vishnucr.brave</p>
+                    <p><strong>Status:</strong> <span style="color: #10b981;">Active & Working</span></p>
+                    <p><strong>SSL:</strong> <span style="color: #10b981;">Ready for Setup</span></p>
+                    <p><strong>DNS:</strong> <span style="color: #10b981;">Configured</span></p>
+                </div>
+                
+                <div class="content-card">
+                    <h3><i class="fas fa-tools"></i> Technical Details</h3>
+                    <p><strong>Framework:</strong> HTML5, CSS3, JavaScript</p>
+                    <p><strong>Responsive:</strong> <span style="color: #10b981;">Yes</span></p>
+                    <p><strong>Mobile Optimized:</strong> <span style="color: #10b981;">Yes</span></p>
+                    <p><strong>Performance:</strong> <span style="color: #10b981;">Optimized</span></p>
+                </div>
+                
+                <div class="content-card">
+                    <h3><i class="fas fa-rocket"></i> Next Steps</h3>
+                    <p><strong>1.</strong> Customize the content for your needs</p>
+                    <p><strong>2.</strong> Set up email services</p>
+                    <p><strong>3.</strong> Add SSL certificate</p>
+                    <p><strong>4.</strong> Configure analytics and monitoring</p>
+                </div>
+            </div>
+            
+            <!-- Success Message -->
+            <div class="content-card" style="margin-top: 2rem; background: linear-gradient(135deg, #10b981, #059669); color: white; text-align: center;">
+                <h2><i class="fas fa-check-circle"></i> Congratulations!</h2>
+                <p style="font-size: 1.1rem; margin: 1rem 0;">Your domain <strong>vishnucr.brave</strong> is successfully configured and working perfectly. This sample website demonstrates that all functionality is operational and ready for your content.</p>
+                <div style="margin-top: 2rem;">
+                    <a href="index.html" class="btn" style="background: white; color: #10b981; margin: 0.5rem;">
+                        <i class="fas fa-home"></i> Go to Homepage
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Vishnu CR</h3>
+                    <p>Domain testing website</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Vishnu CR. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
